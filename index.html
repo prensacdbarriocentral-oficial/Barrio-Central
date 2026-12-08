@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#300812">
+<meta name="description" content="Sitio institucional del Club Deportivo Barrio Central. Historia, fútbol, socios, sponsors y comunidad.">
+<title>Club Deportivo Barrio Central | Sitio oficial</title>
+<style>
+:root{--wine:#350914;--wine2:#570d20;--red:#a91d2d;--gold:#d9ad48;--cream:#fff8e9;--ink:#24171a;--muted:#6f6264}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#faf7f2;color:var(--ink);line-height:1.55}
+a{color:inherit}.top{background:var(--wine);color:#f8e8c4;padding:8px 5%;font-size:.82rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:linear-gradient(120deg,#28060f,#57101e);color:white;position:sticky;top:0;z-index:5;box-shadow:0 5px 22px #16040a55}
+.nav{max-width:1180px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;letter-spacing:.04em}.brand small{display:block;color:#e4c77f;font-weight:600;letter-spacing:.12em;font-size:.65rem}
+.crest{width:58px;height:58px;object-fit:contain;border-radius:50%;background:#fff1d2;padding:3px}.crest-fallback{display:grid;place-items:center;color:var(--gold);font-size:1.4rem;border:2px solid var(--gold)}
+nav{display:flex;gap:17px;flex-wrap:wrap}nav a{text-decoration:none;color:#fff4df;font-size:.88rem;font-weight:700}nav a:hover{color:var(--gold)}
+.menu{display:none;background:transparent;color:white;border:1px solid #ffffff66;padding:8px 12px;border-radius:8px}
+.hero{background:linear-gradient(90deg,#21050ddd,#3b0915bb),radial-gradient(circle at 75% 20%,#a52b37,#25050c);color:white;padding:76px 22px 68px}
+.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:38px}
+.kicker{color:var(--gold);font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6vw,5.4rem);line-height:.98;margin:12px 0 18px;letter-spacing:-.04em}
+.hero p{font-size:1.15rem;color:#f4e8dc;max-width:650px}.hero .crest{width:min(300px,100%);height:auto;border-radius:50%;padding:8px;box-shadow:0 0 0 5px #d9ad4866,0 20px 50px #0008;justify-self:center}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 19px;border-radius:6px;text-decoration:none;font-weight:800;border:1px solid var(--gold);background:var(--gold);color:#2b0a11}.btn.secondary{background:transparent;color:white}
+.wrap{max-width:1180px;margin:auto;padding:64px 22px}.section-head{max-width:720px;margin-bottom:28px}.section-head h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:5px 0 10px;color:var(--wine)}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #eadfda;border-radius:12px;padding:23px;box-shadow:0 8px 24px #3b10100b}.card h3{margin:0 0 8px;color:var(--wine)}.tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#9b7125;font-weight:900}
+.history{background:#f0e8df}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.year{font-size:1.65rem;color:var(--red);font-weight:900}.highlight{background:var(--wine);color:#fff;padding:32px;border-radius:14px}.highlight h2{color:var(--gold);margin-top:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.radio{background:linear-gradient(135deg,#280710,#681326);color:white;border-radius:14px;padding:30px}.radio h2{color:var(--gold);margin-top:0}.radio audio{width:100%;margin-top:16px}
+.forum-post{border-bottom:1px solid #eee;padding:12px 0}.forum-post:last-child{border:0}
+form{display:grid;gap:12px}input,select,textarea{width:100%;padding:12px;border:1px solid #d9c9c3;border-radius:7px;font:inherit;background:white}textarea{min-height:95px}button{cursor:pointer}
+.note{font-size:.85rem;color:var(--muted)}.notice{background:#fff4d9;border-left:4px solid var(--gold);padding:13px 16px;border-radius:5px;font-size:.9rem}
+footer{background:#21050c;color:#f6e9d8;padding:34px 22px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:var(--gold)}
+@media(max-width:850px){.hero-inner{grid-template-columns:1fr}.hero .crest{width:190px;grid-row:1}.grid,.timeline{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}nav{display:none;position:absolute;left:0;right:0;top:82px;background:var(--wine);padding:18px 24px;flex-direction:column}nav.open{display:flex}.menu{display:block}}
+@media(max-width:560px){.grid,.timeline{grid-template-columns:1fr}.hero{padding:48px 18px}.wrap{padding:46px 18px}.top{justify-content:center;text-align:center}.brand{font-size:.88rem}}
+</style>
+</head>
+<body>
+<div class="top"><span>LA MATANZA · BUENOS AIRES</span><span>FÚTBOL · AMIGOS · BARRIO · FAMILIA</span></div>
+<header><div class="nav">
+<a class="brand" href="#inicio"><img src="assets/escudo.jpg" alt="Escudo del Club Deportivo Barrio Central" class="crest"><span>CLUB DEPORTIVO<br>BARRIO CENTRAL<small>SITIO INSTITUCIONAL</small></span></a>
+<button class="menu" id="menuBtn" aria-label="Abrir menú">Menú ☰</button>
+<nav id="nav"><a href="#historia">Historia</a><a href="#futbol">Fútbol</a><a href="#socios">Socios</a><a href="#sponsors">Sponsors</a><a href="#radio">Radio</a><a href="#comunidad">Comunidad</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="hero-inner"><div>
+<div class="kicker">Una nueva etapa, la misma pasión</div>
+<h1>Del barrio,<br><span style="color:var(--gold)">para el barrio.</span></h1>
+<p>Una institución que nació con un sueño, construyó su historia en el fútbol y hoy comienza un nuevo capítulo como Club Deportivo Barrio Central.</p>
+<div class="actions"><a class="btn" href="#socios">Quiero sumarme</a><a class="btn secondary" href="#historia">Conocé nuestra historia</a></div>
+</div><img src="assets/escudo.jpg" alt="Escudo del Club Deportivo Barrio Central" class="crest"></div></section>
+
+<section class="wrap" id="historia"><div class="section-head"><div class="tag">Nuestra identidad</div><h2>Una historia que sigue creciendo</h2><p>De Sporting Humaitá a Club Deportivo Barrio Central: cambió el nombre, pero la pasión por el fútbol y el sentido de pertenencia siguen vivos.</p></div>
+<div class="timeline">
+<article class="card"><div class="year">2023</div><h3>El comienzo</h3><p>El 28 de enero de 2023 nació Sporting Humaitá, fundado por Alcides Rubén Giménez y Pedro Giménez, con el sueño de homenajear a un club de Paraguay.</p></article>
+<article class="card"><div class="year">La trayectoria</div><h3>Partidos y logros</h3><p>El club vivió ascensos de Liga B a Liga A, amistosos frente a Deportivo Español, Comunicaciones y El Puente FC, y el paso de jugadores que dejaron su huella.</p></article>
+<article class="card"><div class="year">Nueva etapa</div><h3>Barrio Central</h3><p>Tras la mudanza del fundador a La Matanza, el club adopta el nombre del barrio donde comienza esta nueva etapa: Barrio Central.</p></article>
+</div></section>
+
+<section class="history"><div class="wrap"><div class="section-head"><div class="tag">Proyecto deportivo</div><h2>Un club abierto a la comunidad</h2><p>Queremos seguir creciendo, sumar personas comprometidas y generar oportunidades para chicos, chicas y grandes.</p></div>
+<div class="grid" id="futbol">
+<div class="card"><div class="tag">Fútbol</div><h3>Jugadores y jugadoras</h3><p>Convocatorias para distintas edades y categorías. Próximamente publicaremos días, horarios y lugar de pruebas.</p></div>
+<div class="card"><div class="tag">Cuerpo técnico</div><h3>Entrenadores</h3><p>Buscamos directores técnicos y colaboradores con compromiso, responsabilidad y ganas de trabajar en equipo.</p></div>
+<div class="card"><div class="tag">Comunidad</div><h3>Familias y colaboradores</h3><p>Un espacio para acompañar el crecimiento deportivo, social e institucional del club.</p></div>
+</div></div></section>
+
+<section class="wrap split">
+<div class="highlight" id="socios"><div class="tag">Sé parte</div><h2>Sumate como socio</h2><p>Tu apoyo ayuda a construir el presente y el futuro de nuestra institución.</p><a class="btn" href="#contacto">Consultar cómo asociarme</a></div>
+<div class="card" id="sponsors"><div class="tag">Acompañá el proyecto</div><h2 style="color:var(--wine)">Sponsors y comercios</h2><p>Invitamos a empresas, comercios y emprendedores a acompañar al Club Deportivo Barrio Central y crecer junto a nuestra comunidad.</p><a class="btn" href="#contacto">Quiero ser sponsor</a></div>
+</section>
+
+<section class="wrap split" id="radio">
+<div class="radio"><div class="tag">En preparación</div><h2>Barrio Central Radio</h2><p>Música, entrevistas, noticias y todo el fútbol del club.</p><audio controls preload="none"><source src="" type="audio/mpeg">El reproductor estará disponible cuando se configure la señal de radio online.</audio><p class="note" style="color:#ead9d5">La transmisión en vivo todavía no está conectada.</p></div>
+<div class="card" id="comunidad"><div class="tag">Comunidad digital</div><h2 style="color:var(--wine)">Foro Barrio Central</h2><div class="forum-post"><strong>Presentate ante la comunidad</strong><br><span class="note">Contanos cómo conociste al club.</span></div><div class="forum-post"><strong>Recuerdos de Sporting Humaitá</strong><br><span class="note">Compartí anécdotas y fotos históricas.</span></div><div class="forum-post"><strong>Ideas para esta nueva etapa</strong><br><span class="note">Propuestas para seguir creciendo.</span></div><p class="notice">El foro está presentado como maqueta. Para publicar y guardar mensajes se necesita activar un sistema de usuarios y base de datos.</p></div>
+</section>
+
+<section class="history" id="contacto"><div class="wrap split"><div><div class="tag">Contacto institucional</div><h2 style="color:var(--wine);font-size:2.4rem">Construyamos juntos el futuro del club.</h2><p>Dejanos tu consulta para sumarte como socio, jugador/a, entrenador/a, colaborador o sponsor.</p><p><strong>Ubicación:</strong> Barrio Central, La Matanza, Buenos Aires, Argentina.</p>
+<p><strong>Correo:</strong> <a href="mailto:prensacdbarriocentral@gmail.com">prensacdbarriocentral@gmail.com</a></p>
+<p><strong>WhatsApp:</strong> <a href="https://wa.me/5491132875630" target="_blank" rel="noopener">11 3287-5630</a></p></div>
+<div class="card"><form id="contactForm"><label>Nombre<input required name="nombre" placeholder="Tu nombre"></label><label>Motivo de contacto<select name="motivo"><option>Quiero ser socio/a</option><option>Prueba de jugador/a</option><option>Director/a técnico/a</option><option>Quiero ser sponsor</option><option>Quiero colaborar</option><option>Otra consulta</option></select></label><label>Mensaje<textarea name="mensaje" placeholder="Escribí tu consulta"></textarea></label><button class="btn" type="submit">Preparar consulta</button></form><p class="note" id="formMsg">El formulario es una demostración y todavía no envía datos. Para consultas reales, escribinos a prensacdbarriocentral@gmail.com o por WhatsApp al 11 3287-5630.</p></div>
+</div></section>
+</main>
+<footer><div class="foot"><div><strong>CLUB DEPORTIVO BARRIO CENTRAL</strong><br>Una nueva etapa, la misma pasión.</div><div>La Matanza · Buenos Aires<br>Fútbol | Amigos | Barrio | Familia</div><div>© <span id="year"></span> Club Deportivo Barrio Central</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const msg=`Hola, soy ${f.get('nombre')}. Motivo: ${f.get('motivo')}. ${f.get('mensaje')}`;document.getElementById('formMsg').textContent='Consulta preparada. Cuando conectemos el canal oficial de contacto, este formulario podrá enviarla. Por ahora copiá este mensaje: '+msg;});
+</script>
+</body></html>

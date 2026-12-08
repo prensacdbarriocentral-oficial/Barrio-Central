@@ -1,0 +1,27 @@
+CLUB DEPORTIVO BARRIO CENTRAL — SITIO WEB INICIAL
+
+CONTENIDO
+- index.html: sitio institucional adaptable a celulares y computadoras.
+- assets/: escudo del club, si la imagen original estuvo disponible al generar el paquete.
+
+CÓMO PROBAR
+1. Descomprimir el ZIP.
+2. Abrir index.html en un navegador.
+3. Para publicarlo, subir la carpeta completa a un servicio de hosting estático.
+
+IMPORTANTE: es una primera maqueta funcional de presentación, no un sitio ya publicado.
+El formulario todavía no envía ni almacena datos. El foro es una vista de demostración,
+sin cuentas ni publicaciones persistentes. La radio tiene reproductor preparado, pero
+necesita una URL de streaming real para transmitir. Antes de abrir inscripciones se deben
+configurar un canal de contacto seguro, política de privacidad y permisos para imágenes
+de menores.
+
+DATOS INCORPORADOS
+- Sporting Humaitá fundado el 28/01/2023 por Alcides Rubén Giménez y Pedro Giménez.
+- Origen: Lanús Este, Monte Chingolo, Lanús.
+- Refundación como Club Deportivo Barrio Central en La Matanza.
+- Ascensos de Liga B a Liga A y amistosos mencionados por el fundador.
+
+CONTACTO OFICIAL
+Correo: prensacdbarriocentral@gmail.com
+WhatsApp: 11 3287-5630
