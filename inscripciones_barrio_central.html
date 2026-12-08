@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b101d">
+<title>Inscripciones | Club Deportivo Barrio Central</title>
+<style>
+:root{--wine:#4b101d;--red:#a52d3d;--gold:#c7a45b;--cream:#f7f2e9;--ink:#28171a;--muted:#75696a}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:var(--wine);color:white;padding:22px 16px;border-bottom:4px solid var(--gold)}
+.wrap{width:min(920px,100% - 28px);margin:auto}.brand{display:flex;align-items:center;gap:14px}.crest{width:66px;height:66px;border:2px solid var(--gold);border-radius:50%;object-fit:cover;display:block}
+h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:0}.subtitle{color:#e8d7b1;letter-spacing:.12em;font-size:12px;margin-top:6px}
+main{padding:28px 0 50px}.intro{margin-bottom:22px}.intro h2{font-size:25px;margin:0 0 8px;color:var(--wine)}.intro p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:#fff;border:1px solid #e7ded2;border-radius:18px;padding:22px;box-shadow:0 5px 20px #32141a0b}
+.card h3{margin:0 0 5px;color:var(--wine);font-size:21px}.hint{margin:0 0 18px;color:var(--muted);font-size:14px}
+label{display:block;font-weight:650;font-size:14px;margin:13px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #d9cfc7;border-radius:10px;background:#fff;color:var(--ink);font:inherit}input:focus,select:focus,textarea:focus{outline:2px solid #c7a45b66;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.full{grid-column:1/-1}
+.consent{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--muted);margin:16px 0}.consent input{width:auto;margin-top:4px}
+button{width:100%;border:0;border-radius:11px;background:var(--wine);color:#fff;font-weight:750;padding:14px 16px;font:inherit;cursor:pointer}button:hover{background:var(--red)}
+.note{background:#f4ead8;border-left:4px solid var(--gold);padding:12px 14px;border-radius:8px;font-size:13px;color:#59484a;margin-top:18px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.card{padding:18px}.grid{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap brand"><img class="crest" src="assets/escudo.jpg" alt="Escudo del Club Deportivo Barrio Central"><div><h1>Club Deportivo Barrio Central</h1><div class="subtitle">INSCRIPCIONES OFICIALES</div></div></div></header>
+<main class="wrap">
+<section class="intro"><h2>Sumate al club</h2><p>Completá el formulario correspondiente. Al tocar el botón, se abrirá WhatsApp con el mensaje preparado para que puedas revisarlo y enviarlo al club.</p></section>
+<div class="cards">
+<section class="card">
+<h3>Inscripción de socios</h3><p class="hint">Para quienes quieran acompañar y formar parte de la comunidad del club.</p>
+<form id="socios">
+<div class="grid">
+<div><label for="sn">Nombre</label><input id="sn" name="Nombre" autocomplete="given-name" required></div>
+<div><label for="sa">Apellido</label><input id="sa" name="Apellido" autocomplete="family-name" required></div>
+<div><label for="sedad">Edad</label><input id="sedad" name="Edad" type="number" min="1" max="110" required></div>
+<div><label for="stel">Teléfono</label><input id="stel" name="Teléfono" type="tel" autocomplete="tel" required></div>
+<div class="full"><label for="scorreo">Correo electrónico (opcional)</label><input id="scorreo" name="Correo" type="email" autocomplete="email"></div>
+</div>
+<label class="consent"><input type="checkbox" required><span>Confirmo que los datos son correctos y acepto enviarlos al club por WhatsApp.</span></label>
+<button type="submit">Enviar inscripción de socio por WhatsApp</button>
+</form>
+</section>
+<section class="card">
+<h3>Inscripción de jugadores y jugadoras</h3><p class="hint">Para consultar por pruebas, entrenamientos y categorías.</p>
+<form id="jugadores">
+<div class="grid">
+<div><label for="jn">Nombre</label><input id="jn" name="Nombre" required></div>
+<div><label for="ja">Apellido</label><input id="ja" name="Apellido" required></div>
+<div><label for="jedad">Edad</label><input id="jedad" name="Edad" type="number" min="1" max="110" required></div>
+<div><label for="jtel">Teléfono de contacto</label><input id="jtel" name="Teléfono de contacto" type="tel" required></div>
+<div><label for="jcat">Categoría</label><select id="jcat" name="Categoría" required><option value="">Seleccionar</option><option>Infantil</option><option>Juvenil</option><option>Mayores</option><option>Femenino</option><option>Veteranos</option><option>No sé / necesito orientación</option></select></div>
+<div><label for="jpos">Posición</label><select id="jpos" name="Posición"><option>No especificada</option><option>Arquero/a</option><option>Defensor/a</option><option>Mediocampista</option><option>Delantero/a</option></select></div>
+<div class="full"><label for="jexp">Experiencia futbolística (opcional)</label><textarea id="jexp" name="Experiencia" rows="2" placeholder="Clubes anteriores o si estás empezando"></textarea></div>
+</div>
+<label class="consent"><input id="jconsent" type="checkbox" required><span>Confirmo que los datos son correctos y acepto enviarlos al club por WhatsApp.</span></label>
+<label class="consent"><input id="jtutor" type="checkbox"><span>Si la persona inscripta es menor de 18 años, confirmo que soy su madre, padre o tutor/a y autorizo el contacto del club.</span></label>
+<button type="submit">Enviar inscripción deportiva por WhatsApp</button>
+</form>
+</section>
+</div>
+<div class="note"><strong>Privacidad:</strong> no ingreses DNI, domicilio ni información médica en este formulario. Los datos se envían únicamente cuando vos abrís WhatsApp y presionás Enviar. Para menores de edad, la inscripción debe ser realizada o autorizada por una persona adulta responsable.</div>
+</main>
+<footer>Club Deportivo Barrio Central · Una nueva etapa, la misma pasión</footer>
+<script>
+const clubWhatsApp = "5491132875630";
+function sendForm(form, title, extraCheck) {
+  form.addEventListener("submit", function(event) {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const lines = [title, ...Array.from(data.entries()).map(([key,value]) => `${key}: ${value}`)];
+    if (extraCheck && !extraCheck()) return;
+    const message = encodeURIComponent(lines.join("\n"));
+    window.open(`https://wa.me/${clubWhatsApp}?text=${message}`, "_blank", "noopener");
+  });
+}
+sendForm(document.getElementById("socios"), "Hola, quiero solicitar mi inscripción como socio/a del Club Deportivo Barrio Central:");
+sendForm(document.getElementById("jugadores"), "Hola, quiero inscribirme/consultar por actividades deportivas en el Club Deportivo Barrio Central:", () => {
+  const age = Number(document.getElementById("jedad").value);
+  const tutor = document.getElementById("jtutor").checked;
+  if (age < 18 && !tutor) {
+    alert("Para una persona menor de 18 años, debe confirmar la autorización una madre, padre o tutor/a.");
+    return false;
+  }
+  return true;
+});
+</script>
+</body></html>
